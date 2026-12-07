@@ -14,7 +14,5 @@ for(let a = 1; a <= 20; a++){
 // Print all odd numbers from 20 to 1
 console.log("-------\n-------");
 for(let a = 20; a >= 1; a--){
-    if(a % 2 !== 0){
         console.log(`${a}`);
-    }
 }   
